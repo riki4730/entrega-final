@@ -1,0 +1,24 @@
+.carrito-subtotal {
+  font-weight: bold;
+}
+
+.carrito-resumen {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 20px;
+  padding: 15px 20px;
+  background-color: white;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.carrito-total {
+  font-size: 18px;
+}
+
+.carrito-total strong {
+  font-size: 24px;
+}

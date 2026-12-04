@@ -1,0 +1,58 @@
+.header {
+  background-color: #222;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px 20px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+}
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 20px;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+}
+
+.nav a:hover,
+.nav a.activo {
+  text-decoration: underline;
+}
+
+.contador {
+  background-color: white;
+  color: #222;
+  border-radius: 10px;
+  padding: 1px 7px;
+  margin-left: 5px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.salir {
+  background: none;
+  border: 1px solid white;
+  color: white;
+  padding: 4px 10px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.salir:hover {
+  background-color: white;
+  color: #222;
+}

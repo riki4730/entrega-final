@@ -1,0 +1,88 @@
+.lista-productos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 15px;
+}
+
+.item {
+  background-color: white;
+  width: 220px;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+  border: 1px solid #ccc;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.item-imagen {
+  position: relative;
+}
+
+.item img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.item-oferta {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  background-color: #222;
+  color: white;
+  font-size: 12px;
+  padding: 3px 8px;
+  border-radius: 10px;
+}
+
+.item-categoria {
+  color: gray;
+  font-size: 14px;
+}
+
+.item-precio {
+  font-weight: bold;
+  margin: 4px 0;
+}
+
+.item-stock {
+  font-size: 13px;
+  color: gray;
+}
+
+.item-contador {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 6px 0;
+}
+
+.item-contador button {
+  width: 28px;
+  height: 28px;
+  border: 1px solid #222;
+  border-radius: 50%;
+  background-color: white;
+  cursor: pointer;
+}
+
+.item-contador button:hover {
+  background-color: #ddd;
+}
+
+.item-aviso {
+  color: #2c5a22;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+@media (max-width: 520px) {
+  .lista-productos {
+    justify-content: center;
+  }
+}

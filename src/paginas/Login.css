@@ -1,0 +1,18 @@
+.login {
+  display: flex;
+  justify-content: center;
+}
+
+.login-cambiar {
+  background: none;
+  border: none;
+  color: #222;
+  font-size: 14px;
+  text-decoration: underline;
+  cursor: pointer;
+  margin-top: 5px;
+}
+
+.login-cambiar:hover {
+  color: #555;
+}
